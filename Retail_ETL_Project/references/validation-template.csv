@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 rows and RESULT PASS,160 rows and RESULT PASS,Pass,output/profile_report.txt
+T02,Missing or empty input,FAIL: could not read input,FAIL: could not read input (EmptyDataError),Pass,output/profile_report_synthetic_empty.txt
+T03,Constraint violation,Duplicate event_id 1 and RESULT FAIL,Duplicate event_id 1 and RESULT FAIL,Pass,output/profile_report_synthetic_duplicate.txt

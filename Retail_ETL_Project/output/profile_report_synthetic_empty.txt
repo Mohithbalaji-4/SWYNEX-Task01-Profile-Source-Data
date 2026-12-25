@@ -1,0 +1,3 @@
+RETAIL ETL - SOURCE DATA PROFILE
+Input file: synthetic_empty.csv
+FAIL: could not read input (EmptyDataError)

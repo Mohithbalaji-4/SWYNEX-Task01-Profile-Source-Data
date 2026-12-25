@@ -1,0 +1,14 @@
+RETAIL ETL - SOURCE DATA PROFILE
+Input file: synthetic_duplicate.csv
+Rows: 160   Columns: 6
+Blank values: 0
+Fully duplicate rows: 0
+Duplicate event_id: 1
+Duplicate order_id: 0
+Invalid timestamps: 0
+Invalid or negative amounts: 0
+Earliest updated_at: 2026-01-01 08:00:00+00:00
+Latest updated_at: 2026-01-07 23:00:00+00:00
+region counts: {'South': 47, 'East': 41, 'North': 40, 'West': 32}
+status counts: {'pending': 62, 'closed': 51, 'open': 47}
+RESULT: FAIL
